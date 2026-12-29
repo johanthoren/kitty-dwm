@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to the coding agent when working with code in this repository.
 
 ## Repository Overview
 
@@ -164,5 +164,4 @@ Critical dependencies and integrations:
 - **kitten ssh**: Built-in SSH client with automatic remote shell integration
 - **lazygit**: Git TUI overlay
 - **OMP**: Default agentic shell launched by `cmd+shift+c` and `cmd+shift+d`
-- Ensure that the README.md and CLAUDE.md are both up-to-date when changing the behavior of the configuration.
-- Never include git-attribution or co-authored-by.
+- Ensure that README.md and AGENTS.md are both up-to-date when changing the behavior of the configuration.
